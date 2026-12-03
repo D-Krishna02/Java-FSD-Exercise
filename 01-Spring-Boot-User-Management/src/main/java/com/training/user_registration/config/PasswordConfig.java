@@ -1,4 +1,4 @@
-package com.training.userregistration.config;
+package com.training.user_registration.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

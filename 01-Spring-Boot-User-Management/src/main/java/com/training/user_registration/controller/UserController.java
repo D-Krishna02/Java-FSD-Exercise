@@ -1,9 +1,9 @@
-package com.training.userregistration.controller;
+package com.training.user_registration.controller;
 
-import com.training.userregistration.common.ApiResponse;
-import com.training.userregistration.dto.RegisterRequest;
-import com.training.userregistration.dto.UpdateUserRequest;
-import com.training.userregistration.dto.UserResponse;
+import com.training.user_registration.common.ApiResponse;
+import com.training.user_registration.dto.RegisterRequest;
+import com.training.user_registration.dto.UpdateUserRequest;
+import com.training.user_registration.dto.UserResponse;
 import com.training.user_registration.service.UserService;
 import io.swagger.v3.oas.annotations.Operation;
 import jakarta.validation.Valid;

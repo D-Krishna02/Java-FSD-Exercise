@@ -1,4 +1,4 @@
-package com.training.userregistration.model;
+package com.training.user_registration.model;
 
 public class User {
 
@@ -43,4 +43,3 @@ public class User {
     public String getMobileNumber() { return mobileNumber; }
     public void setMobileNumber(String mobileNumber) { this.mobileNumber = mobileNumber; }
 }
-

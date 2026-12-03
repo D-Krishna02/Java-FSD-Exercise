@@ -1,4 +1,4 @@
-package com.training.userregistration.dto;
+package com.training.user_registration.dto;
 
 public record UserResponse(
         Integer id,
@@ -8,4 +8,3 @@ public record UserResponse(
         String mobileNumber
 ) {
 }
-

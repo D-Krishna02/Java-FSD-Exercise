@@ -1,4 +1,4 @@
-package com.training.userregistration.common;
+package com.training.user_registration.common;
 
 import java.time.LocalDateTime;
 

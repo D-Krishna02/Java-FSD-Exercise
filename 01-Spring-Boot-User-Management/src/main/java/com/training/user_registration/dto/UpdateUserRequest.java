@@ -1,4 +1,4 @@
-package com.training.userregistration.dto;
+package com.training.user_registration.dto;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
@@ -35,4 +35,3 @@ public class UpdateUserRequest {
     public String getMobileNumber() { return mobileNumber; }
     public void setMobileNumber(String mobileNumber) { this.mobileNumber = mobileNumber; }
 }
-

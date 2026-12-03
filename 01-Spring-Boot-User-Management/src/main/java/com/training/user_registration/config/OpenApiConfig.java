@@ -1,4 +1,4 @@
-package com.training.userregistration.config;
+package com.training.user_registration.config;
 
 import io.swagger.v3.oas.annotations.OpenAPIDefinition;
 import io.swagger.v3.oas.annotations.info.Info;

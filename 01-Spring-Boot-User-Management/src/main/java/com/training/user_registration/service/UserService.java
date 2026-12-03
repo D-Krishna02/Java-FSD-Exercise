@@ -1,11 +1,11 @@
-package com.training.userregistration.service;
+package com.training.user_registration.service;
 
-import com.training.userregistration.dto.RegisterRequest;
-import com.training.userregistration.dto.UpdateUserRequest;
-import com.training.userregistration.dto.UserResponse;
-import com.training.userregistration.common.exception.DuplicateEmailException;
-import com.training.userregistration.common.exception.ResourceNotFoundException;
-import com.training.userregistration.model.User;
+import com.training.user_registration.dto.RegisterRequest;
+import com.training.user_registration.dto.UpdateUserRequest;
+import com.training.user_registration.dto.UserResponse;
+import com.training.user_registration.common.exception.DuplicateEmailException;
+import com.training.user_registration.common.exception.ResourceNotFoundException;
+import com.training.user_registration.model.User;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
