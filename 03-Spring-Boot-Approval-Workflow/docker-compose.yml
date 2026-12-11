@@ -1,8 +1,0 @@
-services:
-  mongodb:
-    image: mongo:7
-    container_name: approval-workflow-mongodb
-    ports: ["27017:27017"]
-    volumes: ["approval_mongo_data:/data/db"]
-volumes:
-  approval_mongo_data:
