@@ -19,18 +19,20 @@ public class User {
     private String password;
 
     private String mobileNumber;
+    private Status status = Status.ACTIVE;
 
     public User() {
     }
 
     public User(String id, String firstName, String lastName,
-                String email, String password, String mobileNumber) {
+                String email, String password, String mobileNumber, Status status) {
         this.id = id;
         this.firstName = firstName;
         this.lastName = lastName;
         this.email = email;
         this.password = password;
         this.mobileNumber = mobileNumber;
+        this.status = status != null ? status : Status.ACTIVE;
     }
 
     public String getId() { return id; }
@@ -50,4 +52,7 @@ public class User {
 
     public String getMobileNumber() { return mobileNumber; }
     public void setMobileNumber(String mobileNumber) { this.mobileNumber = mobileNumber; }
+
+    public Status getStatus() { return status; }
+    public void setStatus(Status status) { this.status = status; }
 }

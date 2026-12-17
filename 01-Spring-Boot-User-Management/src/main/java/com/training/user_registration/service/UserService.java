@@ -5,6 +5,7 @@ import com.training.user_registration.common.exception.ResourceNotFoundException
 import com.training.user_registration.dto.RegisterRequest;
 import com.training.user_registration.dto.UpdateUserRequest;
 import com.training.user_registration.dto.UserResponse;
+import com.training.user_registration.model.Status;
 import com.training.user_registration.model.User;
 import com.training.user_registration.repository.UserRepository;
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -37,7 +38,8 @@ public class UserService {
                 request.getLastName().trim(),
                 email,
                 passwordEncoder.encode(request.getPassword()),
-                request.getMobileNumber()
+                request.getMobileNumber(),
+                Status.ACTIVE
         );
 
         User savedUser = userRepository.save(user);
@@ -70,6 +72,9 @@ public class UserService {
         user.setLastName(request.getLastName().trim());
         user.setEmail(email);
         user.setMobileNumber(request.getMobileNumber());
+        if (request.getStatus() != null) {
+            user.setStatus(request.getStatus());
+        }
 
         User updatedUser = userRepository.save(user);
         return toResponse(updatedUser);
@@ -96,7 +101,8 @@ public class UserService {
                 user.getFirstName(),
                 user.getLastName(),
                 user.getEmail(),
-                user.getMobileNumber()
+                user.getMobileNumber(),
+                user.getStatus()
         );
     }
 }
